@@ -1,0 +1,11 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ClaimDetail (httpResource + id จาก input) > baseline: ข้อความ error ของหน้า detail ตามรหัส HTTP 1`] = `
+{
+  "0": "โหลดเคลมไม่สำเร็จ: เชื่อมต่อ backend ไม่ได้",
+  "400": "โหลดเคลมไม่สำเร็จ: รหัสเคลมไม่ถูกต้อง",
+  "404": "โหลดเคลมไม่สำเร็จ: ไม่พบเคลมนี้",
+  "500": "โหลดเคลมไม่สำเร็จ: backend ตอบ HTTP 500",
+  "503": "โหลดเคลมไม่สำเร็จ: backend ตอบ HTTP 503",
+}
+`;

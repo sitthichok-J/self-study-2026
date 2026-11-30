@@ -1,0 +1,2 @@
+เก็บภาพเสร็จ -> notes\real-run\shots
+exit=0 

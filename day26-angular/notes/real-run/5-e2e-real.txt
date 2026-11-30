@@ -1,0 +1,18 @@
+
+> claim-list-ng@0.0.0 e2e:real
+> playwright test -c playwright.real.config.ts
+
+
+Running 8 tests using 1 worker
+
+  ok 1 [chromium] › e2e-real\real.e2e.ts:30:7 › กับ backend จริง (หรือ real-like) › SSR: HTML ดิบของ /claims มีเคลมที่เพิ่งสร้างและ ng-state (รอจนลิสต์แคชของ backend หมดอายุ) (9.4s)
+  ok 2 [chromium] › e2e-real\real.e2e.ts:47:7 › กับ backend จริง (หรือ real-like) › สร้างเคลมผ่านฟอร์ม: กลับหน้ารายการ และเคลมใหม่ขึ้นใบแรก (อาจช้าตามแคชลิสต์) (10.5s)
+  ok 3 [chromium] › e2e-real\real.e2e.ts:60:7 › กับ backend จริง (หรือ real-like) › detail: เคลมใหม่เป็น PENDING หรือ APPROVED แล้วลงเอยที่ APPROVED เหตุผล ok (1.7s)
+  ok 4 [chromium] › e2e-real\real.e2e.ts:69:7 › กับ backend จริง (หรือ real-like) › detail: ยอดเกิน 5,000,000 สตางค์ ลงเอยที่ REJECTED เหตุผล over_limit (1.6s)
+  ok 5 [chromium] › e2e-real\real.e2e.ts:76:7 › กับ backend จริง (หรือ real-like) › FAKE-POISON ค้าง PENDING (worker ส่งเข้า DLQ ไม่เปลี่ยนสถานะ) (15.4s)
+  ok 6 [chromium] › e2e-real\real.e2e.ts:86:7 › กับ backend จริง (หรือ real-like) › id ที่ไม่ใช่ uuid: backend ตอบ 400 หน้าแสดง "รหัสเคลมไม่ถูกต้อง" (231ms)
+  ok 7 [chromium] › e2e-real\real.e2e.ts:91:7 › กับ backend จริง (หรือ real-like) › uuid ที่ไม่มีอยู่: backend ตอบ 404 หน้าแสดง "ไม่พบเคลมนี้" (272ms)
+  ok 8 [chromium] › e2e-real\real.e2e.ts:96:7 › กับ backend จริง (หรือ real-like) › กรองสถานะ PENDING: เห็น FAKE-POISON ที่ค้างอยู่ และทุกใบเป็น PENDING (542ms)
+
+  8 passed (42.5s)
+exit=0 
