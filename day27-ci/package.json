@@ -1,0 +1,11 @@
+{
+  "name": "day27-ci",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node check-workflows.mjs ..",
+    "test": "node --test",
+    "test:update": "node update-snapshot.mjs"
+  },
+  "devDependencies": { "yaml": "2.8.1" }
+}

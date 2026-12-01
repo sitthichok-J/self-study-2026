@@ -1,0 +1,10 @@
+XX  day13-revocation-ui-cicd/ci/day13.yml  (1 ปัญหา)
+      [dispatch] ไม่มี workflow_dispatch (สั่งรันเองจากหน้า Actions ไม่ได้)
+XX  day14-k8s-kind/ci/day14.yml  (1 ปัญหา)
+      [dispatch] ไม่มี workflow_dispatch (สั่งรันเองจากหน้า Actions ไม่ได้)
+XX  day15-observability-kind/ci/day15.yml  (1 ปัญหา)
+      [dispatch] ไม่มี workflow_dispatch (สั่งรันเองจากหน้า Actions ไม่ได้)
+OK  day25-angular/ci/day25.yml  (0 ปัญหา)
+OK  day26-angular/ci/day26.yml  (0 ปัญหา)
+OK  day27-ci/ci/day27.yml  (0 ปัญหา)
+exit=1

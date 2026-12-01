@@ -1,0 +1,39 @@
+{
+  ".github/workflows/day13.yml": [
+    "dispatch"
+  ],
+  ".github/workflows/day14.yml": [
+    "dispatch"
+  ],
+  ".github/workflows/day15.yml": [
+    "dispatch"
+  ],
+  ".github/workflows/day20.yml": [],
+  ".github/workflows/day25.yml": [],
+  ".github/workflows/day26.yml": [],
+  ".github/workflows/day27.yml": [],
+  ".github/workflows/github-actions.yml": [
+    "dispatch",
+    "paths-dir",
+    "paths-dir",
+    "paths-self",
+    "paths-self",
+    "timeout",
+    "timeout",
+    "timeout",
+    "timeout",
+    "timeout"
+  ],
+  "day13-revocation-ui-cicd/ci/day13.yml": [
+    "dispatch"
+  ],
+  "day14-k8s-kind/ci/day14.yml": [
+    "dispatch"
+  ],
+  "day15-observability-kind/ci/day15.yml": [
+    "dispatch"
+  ],
+  "day25-angular/ci/day25.yml": [],
+  "day26-angular/ci/day26.yml": [],
+  "day27-ci/ci/day27.yml": []
+}

@@ -1,0 +1,58 @@
+# วางที่ <repo>/.github/workflows/day26.yml (GitHub อ่านเฉพาะที่ root ของ repo)
+# รัน unit test, production build (SSR), e2e เดิมกับ mock, แล้ว contract-check + e2e-real กับ real-like (ไม่มี backend จริงใน CI: ไม่มี Docker stack)
+# ยังไม่เคยรันบน GitHub จริงตอนเขียนไฟล์นี้ ผลจริงดูที่หน้า Actions
+name: day26
+on:
+  push:
+    branches: [main]
+    paths: ["day26-angular/**", ".github/workflows/day26.yml"]
+  pull_request:
+    paths: ["day26-angular/**", ".github/workflows/day26.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: day26-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  angular:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: day26-angular/claim-list-ng
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: day26-angular/claim-list-ng/package-lock.json
+      - run: npm ci
+      - run: npm run test:ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - name: e2e เดิมกับ mock
+        run: npx playwright test
+      # real-like ต้องรันค้างจนจบทั้งสองขั้น จึงรวมเป็น step เดียว (process เบื้องหลังข้าม step ไม่แน่นอน)
+      - name: contract-check + e2e-real กับ real-like (ตัวจำลองตามโค้ด Go ไม่ใช่ backend จริง)
+        env:
+          BACKEND_URL: http://localhost:8091
+          REAL_WAIT_MS: "30000"
+        run: |
+          PORT=8091 WORKER_DELAY_MS=800 LIST_TTL_MS=3000 node ../mock-api/real-like.mjs &
+          API_PID=$!
+          trap 'kill $API_PID' EXIT
+          sleep 1
+          WAIT_MS=15000 WAIT_LIST_MS=10000 node ../mock-api/contract-check.mjs http://localhost:8091 --target=real
+          npx playwright test -c playwright.real.config.ts
+      - name: เก็บผลเมื่อล้ม
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-test-results
+          path: day26-angular/claim-list-ng/test-results
+          retention-days: 7

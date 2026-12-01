@@ -1,0 +1,117 @@
+
+> test
+> node --test
+
+TAP version 13
+# Subtest: workflow ปกติ ไม่มีปัญหา
+ok 1 - workflow ปกติ ไม่มีปัญหา
+  ---
+  duration_ms: 12.490781
+  type: 'test'
+  ...
+# Subtest: yaml พัง / ว่าง
+ok 2 - yaml พัง / ว่าง
+  ---
+  duration_ms: 1.355336
+  type: 'test'
+  ...
+# Subtest: จับได้: ไม่มี paths ของตัวเอง
+ok 3 - จับได้: ไม่มี paths ของตัวเอง
+  ---
+  duration_ms: 5.965719
+  type: 'test'
+  ...
+# Subtest: จับได้: paths ไม่ครอบโฟลเดอร์
+ok 4 - จับได้: paths ไม่ครอบโฟลเดอร์
+  ---
+  duration_ms: 4.36166
+  type: 'test'
+  ...
+# Subtest: จับได้: ไม่มี workflow_dispatch
+ok 5 - จับได้: ไม่มี workflow_dispatch
+  ---
+  duration_ms: 3.706538
+  type: 'test'
+  ...
+# Subtest: จับได้: ไม่มี permissions
+ok 6 - จับได้: ไม่มี permissions
+  ---
+  duration_ms: 3.855025
+  type: 'test'
+  ...
+# Subtest: จับได้: ไม่มี timeout
+ok 7 - จับได้: ไม่มี timeout
+  ---
+  duration_ms: 4.392647
+  type: 'test'
+  ...
+# Subtest: จับได้: working-directory ผิด
+ok 8 - จับได้: working-directory ผิด
+  ---
+  duration_ms: 3.343041
+  type: 'test'
+  ...
+# Subtest: จับได้: cache path ผิด
+ok 9 - จับได้: cache path ผิด
+  ---
+  duration_ms: 3.559955
+  type: 'test'
+  ...
+# Subtest: จับได้: action ไม่ pin
+ok 10 - จับได้: action ไม่ pin
+  ---
+  duration_ms: 3.457905
+  type: 'test'
+  ...
+# Subtest: จับได้: script ไม่มีใน package.json
+ok 11 - จับได้: script ไม่มีใน package.json
+  ---
+  duration_ms: 4.745405
+  type: 'test'
+  ...
+# Subtest: จับได้: รัน playwright ก่อนติดตั้ง chromium
+ok 12 - จับได้: รัน playwright ก่อนติดตั้ง chromium
+  ---
+  duration_ms: 7.222532
+  type: 'test'
+  ...
+# Subtest: จับได้: ใช้ npm install แทน npm ci
+ok 13 - จับได้: ใช้ npm install แทน npm ci
+  ---
+  duration_ms: 3.260447
+  type: 'test'
+  ...
+# Subtest: จับได้: upload path อยู่นอกโฟลเดอร์
+ok 14 - จับได้: upload path อยู่นอกโฟลเดอร์
+  ---
+  duration_ms: 3.053771
+  type: 'test'
+  ...
+# Subtest: ไฟล์ชื่ออื่น: paths-self ต้องใช้ชื่อไฟล์จริง
+ok 15 - ไฟล์ชื่ออื่น: paths-self ต้องใช้ชื่อไฟล์จริง
+  ---
+  duration_ms: 1.406422
+  type: 'test'
+  ...
+# Subtest: baseline: ผลตรวจ workflow จริงของ repo
+ok 16 - baseline: ผลตรวจ workflow จริงของ repo
+  ---
+  duration_ms: 275.757871
+  type: 'test'
+  ...
+# Subtest: สำเนาใน day*/ci ต้องเหมือนไฟล์ใน .github/workflows (ถ้ามีทั้งสองที่)
+ok 17 - สำเนาใน day*/ci ต้องเหมือนไฟล์ใน .github/workflows (ถ้ามีทั้งสองที่)
+  ---
+  duration_ms: 71.347659
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3172.104428
+exit=0

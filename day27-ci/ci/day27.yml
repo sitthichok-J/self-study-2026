@@ -1,0 +1,35 @@
+# วางที่ <repo>/.github/workflows/day27.yml (GitHub อ่านเฉพาะที่ root ของ repo)
+# ตรวจไฟล์ workflow ของทุกวันแบบ static (day27-ci/check-workflows.mjs) และรันเทสต์ของตัวตรวจเอง ไม่มี secret ไม่เรียก backend
+# ยังไม่เคยรันบน GitHub จริงตอนเขียนไฟล์นี้ ผลจริงดูที่หน้า Actions
+name: day27
+on:
+  push:
+    branches: [main]
+    paths: ["day27-ci/**", "day*/ci/*.yml", ".github/workflows/day27.yml"]
+  pull_request:
+    paths: ["day27-ci/**", "day*/ci/*.yml", ".github/workflows/day27.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: day27-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  workflows:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: day27-ci
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: day27-ci/package-lock.json
+      - run: npm ci
+      - run: npm test
