@@ -1,6 +1,6 @@
-# Day 27 — CI บน GitHub Actions จริง (เตรียมไว้ ยังไม่ได้รันบน Actions)
+# Day 27 — CI บน GitHub Actions จริง (รันแล้ว 1/12/2026)
 
-**สรุปตรง ๆ: ตอนเขียนไฟล์นี้ยังไม่มี workflow ไหนของ Day 25–27 เคยรันบน GitHub** สิ่งที่ทำไว้แล้วคือเตรียมให้ push แล้วรันได้ และลดโอกาสแดงด้วยสิ่งที่ตรวจล่วงหน้าได้ ผลจริงของ Actions จดที่หัวข้อ `[จดหลังดูหน้า Actions]` ด้านล่าง ตอนนี้ยังว่าง
+**สรุปตรง ๆ: push แล้ว day25, day26, day27 เขียวตั้งแต่รันแรก** ทดลองทำเทสแดงแล้ว day26 แดงจริง และกลับเขียวหลัง revert ผลจริงจดที่หัวข้อ "ผลบน Actions" ด้านล่าง ส่วน "เตรียมอะไรไว้" เป็นแผนที่เขียนไว้ก่อนรัน
 
 ## เตรียมอะไรไว้
 - **จำลอง CI ด้วย checkout สดจาก GitHub** (clone commit `b3994d0` ลงโฟลเดอร์ใหม่ แล้วรันคำสั่งตาม workflow ทีละ step ใน VM): day20 unit 66 ข้อ + build ผ่าน, day25 unit 137 ข้อ + `ci:e2e` 19 ข้อผ่าน, day26 unit 139 + e2e mock 19 + contract-check 20/20 + e2e-real 8/8 (กับตัวจำลอง real-like) ผ่าน ข้อที่จำลองไม่ได้: `npx playwright install --with-deps chromium` (ใน VM ลงไม่ได้ ใช้ chromium ที่มีอยู่แล้วแทน), runner จริงของ GitHub, การ cache npm, สิทธิ์และเครือข่ายของ runner
@@ -21,11 +21,30 @@
 2. ที่ `day27-ci`: `npm ci` แล้ว `npm test` (ต้องผ่าน 17 ข้อ) และ `node check-workflows.mjs ..` (ดูผลทุกไฟล์)
 3. commit + push ผ่าน Fork ไฟล์ workflow ใหม่ trigger ตัวเองตาม `paths`
 4. ดูหน้า Actions อ่าน log ทุก step ที่แดง แก้ทีละจุดจนเขียว สิ่งที่คาดว่าอาจพัง: ลง chromium (`--with-deps`), เวลา runner, พอร์ต 8090/4310/8091, cache npm
-5. ทดลองให้แดง: สร้าง branch ใหม่ `ci-red-experiment` ใช้ `git apply day27-ci/red-test.patch` commit push ดูว่า day26 แดงที่ step `npm run test:ci` แล้วลบ branch
+5. ทดลองให้แดง: (แผนเดิมคือใช้ branch แต่ day26 รันเฉพาะ push เข้า main หรือ pull request จึงเปลี่ยนเป็น push แพตช์เข้า main แล้ว revert ดูหัวข้อผลบน Actions)
 6. จดผลที่ `[จดหลังดูหน้า Actions]` พร้อมเวลารัน และสิ่งที่แก้
 
 ## ผลบน Actions
-`[จดหลังดูหน้า Actions]`
+
+อ่านจากหน้า Actions ของ repo (1/12/2026) ผมเปิดดูได้โดยไม่ได้ sign in จึง **อ่าน log ของแต่ละ step ไม่ได้** เห็นแค่สถานะ ระยะเวลา และ annotation ของ run
+
+| run | commit | ผล | เวลา |
+|---|---|---|---|
+| day25 #1 | 08a317a | เขียว | 1m 9s |
+| day26 #1 | 08a317a | เขียว | 1m 40s |
+| day27 #1 | 08a317a | เขียว | 23s |
+| day26 #2 | 7ebd100 (แพตช์แดง) | **แดง** | 22s |
+| day26 #3 | c761e22 (revert) | เขียว | 1m 25s |
+
+- **รันแรกผ่านหมดโดยไม่ต้องแก้ workflow** ที่คาดว่าอาจพัง (path filter, cache npm, ลง chromium, พอร์ต) ไม่พังสักอย่างตามที่เห็นจากสถานะ
+- **ทดลองแดง:** แก้ expectation ใน `claim-detail.spec.ts` บรรทัดเดียว (ตาม `red-test.patch`) day26 แดงใน 22 วินาที annotation ของ run ชี้ไปที่ไฟล์นั้น บรรทัด 67 พร้อมข้อความ `expected 'โหลดเคลมไม่สำเร็จ: รหัสเคลมไม่ถูกต้อง' to contain 'รหัสเคลมไม่ถูกต้อง (ทดลองให้แดง)'` แล้ว revert กลับเขียว
+- **ทำบน main ไม่ใช่ branch:** day26 รันเฉพาะ push เข้า main หรือ pull request ผมจึง push แพตช์แดงเข้า main แล้ว revert ทันที (ถามคุณก่อนแล้ว) ประวัติ main เลยมี commit เพิ่ม 2 อัน และ main แดงอยู่ช่วงสั้น ๆ
+- **warning ที่เจอและยังไม่แก้:** Node.js 20 deprecated (actions/checkout@v4, setup-node@v4, upload-artifact@v4 ถูกบังคับรันบน Node 24) และตอนแดงมี `No files were found ... claim-list-ng/test-results` เพราะเทสล้มก่อนถึง Playwright จึงไม่มีไฟล์ให้ upload
+- **day09 แดงอยู่เดิม:** workflow เก่า (`github-actions.yml`, ชื่อ day09) แดงที่ push ของ Day 26 (b3994d0, run #11, 3m 20s) และแดงในทุกรันที่เห็นในหน้า Actions (#3 ถึง #11) ไม่ได้รันกับ push ของ Day 27 เพราะ paths ไม่ครอบ ยังไม่รู้สาเหตุเพราะอ่าน log ไม่ได้ ตัวตรวจของวันนี้ก็เคยชี้ว่า workflow นี้มีปัญหาอยู่ (ไม่มี timeout และ paths ไม่ครอบตัวเอง)
+- **day26 ใน CI ไม่ได้ต่อ backend Go จริง:** ไม่มี Docker stack ใน runner เทส contract และ e2e-real รันกับ real-like เท่านั้น ผลกับ backend จริง (20/20, 8/8) ยังเป็นผลที่รันบนเครื่องวันที่ 30/11
+- **gofmt ใน Day 8 (CRLF):** ยังไม่ได้ยืนยัน เพราะ workflow day13 ไม่ได้รันใหม่ในวันนี้
+
+ภาพหน้า Actions อยู่ที่ `notes/actions/` (รันแรกเขียว, day26 แดง, day26 กลับเขียว) และในสไลด์ของวันนี้
 
 ## วิธีรัน
 ```
