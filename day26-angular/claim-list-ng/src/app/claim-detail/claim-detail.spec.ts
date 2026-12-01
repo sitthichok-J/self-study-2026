@@ -64,7 +64,7 @@ describe('ClaimDetail (httpResource + id จาก input)', () => {
     const { http, settle, el } = await create('not-a-uuid');
     http.expectOne(`${CLAIMS_URL}/not-a-uuid`).flush({ error: 'invalid input: id is not a uuid' }, { status: 400, statusText: 'Bad Request' });
     await settle();
-    expect(el.querySelector('.error')?.textContent).toContain('รหัสเคลมไม่ถูกต้อง');
+    expect(el.querySelector('.error')?.textContent).toContain('รหัสเคลมไม่ถูกต้อง (ทดลองให้แดง)');
     expect(el.querySelector('.error')?.textContent).not.toContain('HTTP 400');
     expect(el.querySelector('.detail')).toBeNull();
   });
