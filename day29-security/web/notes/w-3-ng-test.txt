@@ -1,0 +1,166 @@
+> Building...
+√ Building...
+Application bundle generation complete. [3.370 seconds] - 2026-12-02T04:58:26.638Z
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.0 [39m[90mC:/Users/ASUS/Documents/self-study-2026/day29-security/web[39m
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/api-proxy.spec.ts [2m([22m[2m50 tests[22m[2m)[22m[32m 102[2mms[22m[39m
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/security-headers.spec.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 27[2mms[22m[39m
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/claim.service.write.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 81[2mms[22m[39m
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/claim.service.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 61[2mms[22m[39m
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/error.interceptor.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 63[2mms[22m[39m
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/idempotency.interceptor.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/api-error.spec.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/claim-resource.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 251[2mms[22m[39m
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/retry.interceptor.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 360[2mms[22m[39m
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/validators.spec.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/interceptor-order.spec.ts [2m([22m[2m1 test[22m[2m)[22m[32m 6[2mms[22m[39m
+[90mstderr[2m | src/app/interceptors.baseline.spec.ts[2m > [22m[2mbaseline: request ที่ออกไป backend[2m > [22m[2mlist, get, create
+[22m[39mNG0505: Angular hydration was requested on the client, but there was no serialized information present in the server response, thus hydration was not enabled. Make sure the `provideClientHydration()` is included into the list of providers in the server part of the application configuration. Find more at https://v22.angular.dev/errors/NG0505
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/interceptors.baseline.spec.ts [2m([22m[2m1 test[22m[2m)[22m[32m 27[2mms[22m[39m
+[90mstderr[2m | src/app/app.config.spec.ts[2m > [22m[2mappConfig (providers ตัวจริง)[2m > [22m[2mเปิด withComponentInputBinding: :id ใน URL เข้า input id ของ ClaimDetail
+[22m[39mNG0505: Angular hydration was requested on the client, but there was no serialized information present in the server response, thus hydration was not enabled. Make sure the `provideClientHydration()` is included into the list of providers in the server part of the application configuration. Find more at https://v22.angular.dev/errors/NG0505
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/auth.guard.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 26[2mms[22m[39m
+[90mstderr[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: โหลดข้อมูลจาก backend (วันที่ 3)[2m > [22m[2mระหว่างรอ response แสดง loading และยังไม่มีการ์ด
+[22m[39mNG0508: Angular has detected that some `@defer` blocks use `hydrate` triggers, but incremental hydration was not enabled. Incremental hydration is enabled by default with `provideClientHydration()`. Make sure `provideClientHydration()` is included in your application config and that you have not opted out using `withNoIncrementalHydration()`.
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: โหลดข้อมูลจาก backend (วันที่ 3)[2m > [22m[2mระหว่างรอ response แสดง loading และยังไม่มีการ์ด
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/app.routes.server.spec.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+[90mstderr[2m | src/app/app.routes.spec.ts[2m > [22m[2mroutes[2m > [22m[2m/ เด้งไป /claims
+[22m[39mNG0508: Angular has detected that some `@defer` blocks use `hydrate` triggers, but incremental hydration was not enabled. Incremental hydration is enabled by default with `provideClientHydration()`. Make sure `provideClientHydration()` is included in your application config and that you have not opted out using `withNoIncrementalHydration()`.
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: โหลดข้อมูลจาก backend (วันที่ 3)[2m > [22m[2mได้ response แล้วซ่อน loading และแสดงการ์ดครบ 5 รายการ
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/app.routes.spec.ts[2m > [22m[2mroutes[2m > [22m[2m/ เด้งไป /claims
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstderr[2m | src/app/app.spec.ts[2m > [22m[2mApp[2m > [22m[2mเข้า / แล้วเด้งไป /claims และโหลดรายการ
+[22m[39mNG0508: Angular has detected that some `@defer` blocks use `hydrate` triggers, but incremental hydration was not enabled. Incremental hydration is enabled by default with `provideClientHydration()`. Make sure `provideClientHydration()` is included in your application config and that you have not opted out using `withNoIncrementalHydration()`.
+
+[90mstdout[2m | src/app/app.spec.ts[2m > [22m[2mApp[2m > [22m[2mเข้า / แล้วเด้งไป /claims และโหลดรายการ
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: โหลดข้อมูลจาก backend (วันที่ 3)[2m > [22m[2mbackend ตอบ 500 แสดงข้อความ error พร้อมปุ่มลองใหม่ และไม่แสดงการ์ด
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstderr[2m | src/app/app.config.spec.ts[2m > [22m[2mappConfig (providers ตัวจริง)[2m > [22m[2minterceptor ที่ลงใน appConfig[2m > [22m[2mPOST ที่ไม่มี key ถูกเติม Idempotency-Key
+[22m[39mNG0505: Angular hydration was requested on the client, but there was no serialized information present in the server response, thus hydration was not enabled. Make sure the `provideClientHydration()` is included into the list of providers in the server part of the application configuration. Find more at https://v22.angular.dev/errors/NG0505
+
+[90mstderr[2m | src/app/app.config.spec.ts[2m > [22m[2mappConfig (providers ตัวจริง)[2m > [22m[2minterceptor ที่ลงใน appConfig[2m > [22m[2mGET ได้ 503 สามครั้ง: ยิง 3 request แล้วได้ ApiError (retry อยู่ในสุด เห็น error ดิบก่อนถูกแปลง)
+[22m[39mNG0505: Angular hydration was requested on the client, but there was no serialized information present in the server response, thus hydration was not enabled. Make sure the `provideClientHydration()` is included into the list of providers in the server part of the application configuration. Find more at https://v22.angular.dev/errors/NG0505
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/claim-card/claim-card.spec.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 449[2mms[22m[39m
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: โหลดข้อมูลจาก backend (วันที่ 3)[2m > [22m[2mเชื่อมต่อ backend ไม่ได้ (status 0) แสดงข้อความเฉพาะ
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/claim-list/claim-list.store.spec.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 428[2mms[22m[39m
+[90mstdout[2m | src/app/app.routes.spec.ts[2m > [22m[2mroutes[2m > [22m[2m/claims/new ตอนยังไม่ล็อกอิน ถูก guard เด้งกลับ /claims?login=required
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: โหลดข้อมูลจาก backend (วันที่ 3)[2m > [22m[2mกดลองใหม่แล้วยิง request ใหม่ และแสดงข้อมูลเมื่อสำเร็จ
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/app.spec.ts [2m([22m[2m4 tests[22m[2m)[22m[33m 451[2mms[22m[39m
+[90mstderr[2m | src/app/app.config.spec.ts[2m > [22m[2mappConfig (providers ตัวจริง)[2m > [22m[2minterceptor ที่ลงใน appConfig[2m > [22m[2mPOST ได้ 503 ไม่ retry และได้ ApiError
+[22m[39mNG0505: Angular hydration was requested on the client, but there was no serialized information present in the server response, thus hydration was not enabled. Make sure the `provideClientHydration()` is included into the list of providers in the server part of the application configuration. Find more at https://v22.angular.dev/errors/NG0505
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/app.config.spec.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 350[2mms[22m[39m
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: โหลดข้อมูลจาก backend (วันที่ 3)[2m > [22m[2mยอดเงินแปลงจากสตางค์เป็นบาท (รวม 5,156,000 สตางค์ = 51560 บาท)
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mเริ่มต้นยังไม่ได้เลือกรายการ แล้วกดเลือกการ์ดที่สองได้
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/claim-detail/claim-detail.spec.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 465[2mms[22m[39m
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mกรองตามสถานะ APPROVED เหลือ CLM-002 กับ CLM-005 แล้วกลับ ALL ได้ครบ
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mกรองตามสถานะ APPROVED เหลือ CLM-002 กับ CLM-005 แล้วกลับ ALL ได้ครบ
+[22m[39m[claim-list] filter เปลี่ยน: status=APPROVED search=""
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/app.routes.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 564[2mms[22m[39m
+   [32m✓[39m routes [2m(7)[22m
+     [33m[2m✓[22m[39m / เด้งไป /claims[33m 353[2mms[22m[39m
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mกรองตามสถานะ APPROVED เหลือ CLM-002 กับ CLM-005 แล้วกลับ ALL ได้ครบ
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mค้นหาด้วย patient_ref และ id ไม่สนตัวพิมพ์เล็กใหญ่
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mค้นหาด้วย patient_ref และ id ไม่สนตัวพิมพ์เล็กใหญ่
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=" fake-gh "
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mค้นหาด้วย patient_ref และ id ไม่สนตัวพิมพ์เล็กใหญ่
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search="clm-001"
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mค้นหาไม่พบแล้วขึ้นข้อความ @empty และยอดรวมที่แสดงเป็น 0
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mค้นหาไม่พบแล้วขึ้นข้อความ @empty และยอดรวมที่แสดงเป็น 0
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search="ไม่มีใครชื่อนี้"
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mข้อความจำนวนและยอดรวมที่แสดงเปลี่ยนตามตัวกรอง (APPROVED = 44500 บาท)
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mข้อความจำนวนและยอดรวมที่แสดงเปลี่ยนตามตัวกรอง (APPROVED = 44500 บาท)
+[22m[39m[claim-list] filter เปลี่ยน: status=APPROVED search=""
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/claim-form/claim-form.spec.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 653[2mms[22m[39m
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mbaseline: ข้อความที่หน้ารายการแสดง และผลกรองแต่ละสถานะ
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mbaseline: ข้อความที่หน้ารายการแสดง และผลกรองแต่ละสถานะ
+[22m[39m[claim-list] filter เปลี่ยน: status=PENDING search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mbaseline: ข้อความที่หน้ารายการแสดง และผลกรองแต่ละสถานะ
+[22m[39m[claim-list] filter เปลี่ยน: status=APPROVED search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: ตัวกรอง ค้นหา และเลือก (ของวันที่ 17 ยังทำงานบนข้อมูลจาก backend)[2m > [22m[2mbaseline: ข้อความที่หน้ารายการแสดง และผลกรองแต่ละสถานะ
+[22m[39m[claim-list] filter เปลี่ยน: status=REJECTED search=""
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/claim-form.parity.spec.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 684[2mms[22m[39m
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: แบ่งหน้าและตัวกรองที่ส่งไป backend (วันที่ 23)[2m > [22m[2mมี 11 แถว: แสดงการ์ด 10 ใบ ปุ่มถัดไปกดได้ ปุ่มก่อนหน้ากดไม่ได้ และเขียนว่าหน้า 1
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: แบ่งหน้าและตัวกรองที่ส่งไป backend (วันที่ 23)[2m > [22m[2mselect ขนาดหน้าเริ่มต้นแสดง 10 ตรงกับที่ store ใช้ขอ (ไม่ใช่ตัวเลือกแรก)
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: แบ่งหน้าและตัวกรองที่ส่งไป backend (วันที่ 23)[2m > [22m[2mมี 5 แถว (หน้าเดียว): ปุ่มถัดไปกดไม่ได้
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: แบ่งหน้าและตัวกรองที่ส่งไป backend (วันที่ 23)[2m > [22m[2mกดถัดไป ยิง request offset 10 แล้วขึ้นหน้า 2 และปุ่มก่อนหน้ากดได้
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: แบ่งหน้าและตัวกรองที่ส่งไป backend (วันที่ 23)[2m > [22m[2mเลือกขนาดหน้า 5 แล้วขอ limit 6 และแสดงการ์ด 5 ใบ
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: แบ่งหน้าและตัวกรองที่ส่งไป backend (วันที่ 23)[2m > [22m[2mเลือกสถานะแล้วโหลดเสร็จ select ยังค้างที่ค่าที่เลือก (ไม่เด้งกลับเป็นทั้งหมด)
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: แบ่งหน้าและตัวกรองที่ส่งไป backend (วันที่ 23)[2m > [22m[2mเลือกสถานะแล้วโหลดเสร็จ select ยังค้างที่ค่าที่เลือก (ไม่เด้งกลับเป็นทั้งหมด)
+[22m[39m[claim-list] filter เปลี่ยน: status=REJECTED search=""
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/claim-form-signal/claim-form-signal.spec.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 825[2mms[22m[39m
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: แบ่งหน้าและตัวกรองที่ส่งไป backend (วันที่ 23)[2m > [22m[2mค้นหาทำงานเฉพาะในหน้าที่โหลดมา และไม่ยิง request ใหม่
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: แบ่งหน้าและตัวกรองที่ส่งไป backend (วันที่ 23)[2m > [22m[2mค้นหาทำงานเฉพาะในหน้าที่โหลดมา และไม่ยิง request ใหม่
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search="clm-003"
+
+[90mstdout[2m | src/app/claim-list/claim-list.spec.ts[2m > [22m[2mClaimList: pager ใน @defer (hydrate on interaction)[2m > [22m[2mมี defer block 1 ตัว และยังไม่มี pager จนกว่าจะ render block
+[22m[39m[claim-list] filter เปลี่ยน: status=ALL search=""
+
+ [32m✓[39m [30m[45m claim-list-ng [49m[39m src/app/claim-list/claim-list.spec.ts [2m([22m[2m21 tests[22m[2m)[22m[33m 935[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m24 passed[39m[22m[90m (24)[39m
+[2m      Tests [22m [1m[32m197 passed[39m[22m[90m (197)[39m
+[2m   Start at [22m 11:58:27
+[2m   Duration [22m 5.88s[2m (environment 70%, setup 15%, tests 7%, import 4%, transform 3%, worker 1%)[22m
+
+exit=0 

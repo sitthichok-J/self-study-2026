@@ -1,0 +1,1143 @@
+> Building...
+√ Building...
+Prerendered 0 static routes.
+Application bundle generation failed. [2.970 seconds] - 2026-12-02T04:58:38.701Z
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/api-error.ts:1:34:
+[37m      1 │ import { HttpErrorResponse } from [32m'@angular/common/http'[37m;
+        ╵                                   [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/app.config.ts:1:70:
+[37m      1 │ ...nConfig, provideBrowserGlobalErrorListeners } from [32m'@angular/core'[37m;
+        ╵                                                       [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/app.config.ts:2:52:
+[37m      2 │ ... provideHttpClient, withInterceptors } from [32m'@angular/common/http'[37m;
+        ╵                                                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/app.config.ts:3:57:
+[37m      3 │ ... provideRouter, withComponentInputBinding } from [32m'@angular/router'[37m;
+        ╵                                                     [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/platform-browser"[0m
+
+    src/app/app.config.ts:8:39:
+[37m      8 │ import { provideClientHydration } from [32m'@angular/platform-browser'[37m;
+        ╵                                        [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/platform-browser" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/platform-browser" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/app.ts:1:34:
+[37m      1 │ import { Component, inject } from [32m'@angular/core'[37m;
+        ╵                                   [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/app.ts:2:59:
+[37m      2 │ ...outerLink, RouterLinkActive, RouterOutlet } from [32m'@angular/router'[37m;
+        ╵                                                     [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/auth.guard.ts:1:23:
+[37m      1 │ import { inject } from [32m'@angular/core'[37m;
+        ╵                        [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/auth.guard.ts:2:38:
+[37m      2 │ import { CanActivateFn, Router } from [32m'@angular/router'[37m;
+        ╵                                       [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/auth.service.ts:1:35:
+[37m      1 │ import { Injectable, signal } from [32m'@angular/core'[37m;
+        ╵                                    [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-card/claim-card.ts:1:51:
+[37m      1 │ import { Component, computed, input, output } from [32m'@angular/core'[37m;
+        ╵                                                    [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/claim-card/claim-card.ts:2:27:
+[37m      2 │ import { RouterLink } from [32m'@angular/router'[37m;
+        ╵                            [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/claim-detail/claim-detail.ts:1:48:
+[37m      1 │ ...rt { HttpErrorResponse, httpResource } from [32m'@angular/common/http'[37m;
+        ╵                                                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-detail/claim-detail.ts:2:43:
+[37m      2 │ import { Component, computed, input } from [32m'@angular/core'[37m;
+        ╵                                            [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/claim-detail/claim-detail.ts:3:27:
+[37m      3 │ import { RouterLink } from [32m'@angular/router'[37m;
+        ╵                            [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-form-signal/claim-form-signal.ts:1:52:
+[37m      1 │ import { Component, computed, inject, signal } from [32m'@angular/core'[37m;
+        ╵                                                     [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/forms/signals"[0m
+
+    src/app/claim-form-signal/claim-form-signal.ts:2:92:
+[37m      2 │ ..., min, pattern, required, validate } from [32m'@angular/forms/signals'[37m;
+        ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/forms" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/forms/signals" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/claim-form-signal/claim-form-signal.ts:3:35:
+[37m      3 │ import { Router, RouterLink } from [32m'@angular/router'[37m;
+        ╵                                    [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "rxjs"[0m
+
+    src/app/claim-form-signal/claim-form-signal.ts:4:31:
+[37m      4 │ import { firstValueFrom } from [32m'rxjs'[37m;
+        ╵                                [32m~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "rxjs" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "rxjs" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-form/claim-form.ts:1:42:
+[37m      1 │ import { Component, inject, signal } from [32m'@angular/core'[37m;
+        ╵                                           [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/forms"[0m
+
+    src/app/claim-form/claim-form.ts:2:72:
+[37m      2 │ ...rmBuilder, ReactiveFormsModule, Validators } from [32m'@angular/forms'[37m;
+        ╵                                                      [32m~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/forms" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/forms" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/claim-form/claim-form.ts:3:35:
+[37m      3 │ import { Router, RouterLink } from [32m'@angular/router'[37m;
+        ╵                                    [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-list/claim-list.store.ts:1:45:
+[37m      1 │ import { Injectable, computed, signal } from [32m'@angular/core'[37m;
+        ╵                                              [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-list/claim-list.ts:1:60:
+[37m      1 │ ...Component, computed, effect, inject, signal } from [32m'@angular/core'[37m;
+        ╵                                                       [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/claim-resource.ts:1:29:
+[37m      1 │ import { httpResource } from [32m'@angular/common/http'[37m;
+        ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/claim.service.ts:1:39:
+[37m      1 │ import { HttpClient, HttpParams } from [32m'@angular/common/http'[37m;
+        ╵                                        [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim.service.ts:2:35:
+[37m      2 │ import { Injectable, inject } from [32m'@angular/core'[37m;
+        ╵                                    [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/error.interceptor.ts:1:53:
+[37m      1 │ ...HttpErrorResponse, HttpInterceptorFn } from [32m'@angular/common/http'[37m;
+        ╵                                                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "rxjs"[0m
+
+    src/app/error.interceptor.ts:2:39:
+[37m      2 │ import { catchError, throwError } from [32m'rxjs'[37m;
+        ╵                                        [32m~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "rxjs" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "rxjs" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/retry.interceptor.ts:1:53:
+[37m      1 │ ...HttpErrorResponse, HttpInterceptorFn } from [32m'@angular/common/http'[37m;
+        ╵                                                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/retry.interceptor.ts:2:39:
+[37m      2 │ import { InjectionToken, inject } from [32m'@angular/core'[37m;
+        ╵                                        [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "rxjs"[0m
+
+    src/app/retry.interceptor.ts:3:41:
+[37m      3 │ import { retry, throwError, timer } from [32m'rxjs'[37m;
+        ╵                                          [32m~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "rxjs" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "rxjs" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/platform-browser"[0m
+
+    src/main.ts:1:37:
+[37m      1 │ import { bootstrapApplication } from [32m'@angular/platform-browser'[37m;
+        ╵                                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/platform-browser" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/platform-browser" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/api-error.ts:1:34:
+[37m      1 │ import { HttpErrorResponse } from [32m'@angular/common/http'[37m;
+        ╵                                   [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/app.config.server.ts:1:58:
+[37m      1 │ ...{ mergeApplicationConfig, ApplicationConfig } from [32m'@angular/core'[37m;
+        ╵                                                       [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/ssr"[0m
+
+    src/app/app.config.server.ts:2:51:
+[37m      2 │ import { provideServerRendering, withRoutes } from [32m'@angular/ssr'[37m;
+        ╵                                                    [32m~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/ssr" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/ssr" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/app.config.ts:1:70:
+[37m      1 │ ...nConfig, provideBrowserGlobalErrorListeners } from [32m'@angular/core'[37m;
+        ╵                                                       [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/app.config.ts:2:52:
+[37m      2 │ ... provideHttpClient, withInterceptors } from [32m'@angular/common/http'[37m;
+        ╵                                                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/app.config.ts:3:57:
+[37m      3 │ ... provideRouter, withComponentInputBinding } from [32m'@angular/router'[37m;
+        ╵                                                     [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/platform-browser"[0m
+
+    src/app/app.config.ts:8:39:
+[37m      8 │ import { provideClientHydration } from [32m'@angular/platform-browser'[37m;
+        ╵                                        [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/platform-browser" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/platform-browser" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/ssr"[0m
+
+    src/app/app.routes.server.ts:1:40:
+[37m      1 │ import { RenderMode, ServerRoute } from [32m'@angular/ssr'[37m;
+        ╵                                         [32m~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/ssr" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/ssr" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/app.ts:1:34:
+[37m      1 │ import { Component, inject } from [32m'@angular/core'[37m;
+        ╵                                   [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/app.ts:2:59:
+[37m      2 │ ...outerLink, RouterLinkActive, RouterOutlet } from [32m'@angular/router'[37m;
+        ╵                                                     [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/auth.guard.ts:1:23:
+[37m      1 │ import { inject } from [32m'@angular/core'[37m;
+        ╵                        [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/auth.guard.ts:2:38:
+[37m      2 │ import { CanActivateFn, Router } from [32m'@angular/router'[37m;
+        ╵                                       [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/auth.service.ts:1:35:
+[37m      1 │ import { Injectable, signal } from [32m'@angular/core'[37m;
+        ╵                                    [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-card/claim-card.ts:1:51:
+[37m      1 │ import { Component, computed, input, output } from [32m'@angular/core'[37m;
+        ╵                                                    [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/claim-card/claim-card.ts:2:27:
+[37m      2 │ import { RouterLink } from [32m'@angular/router'[37m;
+        ╵                            [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/claim-detail/claim-detail.ts:1:48:
+[37m      1 │ ...rt { HttpErrorResponse, httpResource } from [32m'@angular/common/http'[37m;
+        ╵                                                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-detail/claim-detail.ts:2:43:
+[37m      2 │ import { Component, computed, input } from [32m'@angular/core'[37m;
+        ╵                                            [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/claim-detail/claim-detail.ts:3:27:
+[37m      3 │ import { RouterLink } from [32m'@angular/router'[37m;
+        ╵                            [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-form-signal/claim-form-signal.ts:1:52:
+[37m      1 │ import { Component, computed, inject, signal } from [32m'@angular/core'[37m;
+        ╵                                                     [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/forms/signals"[0m
+
+    src/app/claim-form-signal/claim-form-signal.ts:2:92:
+[37m      2 │ ..., min, pattern, required, validate } from [32m'@angular/forms/signals'[37m;
+        ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/forms" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/forms/signals" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/claim-form-signal/claim-form-signal.ts:3:35:
+[37m      3 │ import { Router, RouterLink } from [32m'@angular/router'[37m;
+        ╵                                    [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "rxjs"[0m [1m[35m[plugin angular-rxjs-resolution][0m
+
+    src/app/claim-form-signal/claim-form-signal.ts:4:31:
+[37m      4 │ import { firstValueFrom } from [32m'rxjs'[37m;
+        ╵                                [32m~~~~~~[0m
+
+  You can mark the path "rxjs" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-form/claim-form.ts:1:42:
+[37m      1 │ import { Component, inject, signal } from [32m'@angular/core'[37m;
+        ╵                                           [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/forms"[0m
+
+    src/app/claim-form/claim-form.ts:2:72:
+[37m      2 │ ...rmBuilder, ReactiveFormsModule, Validators } from [32m'@angular/forms'[37m;
+        ╵                                                      [32m~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/forms" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/forms" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/router"[0m
+
+    src/app/claim-form/claim-form.ts:3:35:
+[37m      3 │ import { Router, RouterLink } from [32m'@angular/router'[37m;
+        ╵                                    [32m~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/router" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/router" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-list/claim-list.store.ts:1:45:
+[37m      1 │ import { Injectable, computed, signal } from [32m'@angular/core'[37m;
+        ╵                                              [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim-list/claim-list.ts:1:60:
+[37m      1 │ ...Component, computed, effect, inject, signal } from [32m'@angular/core'[37m;
+        ╵                                                       [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/claim-resource.ts:1:29:
+[37m      1 │ import { httpResource } from [32m'@angular/common/http'[37m;
+        ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/claim.service.ts:1:39:
+[37m      1 │ import { HttpClient, HttpParams } from [32m'@angular/common/http'[37m;
+        ╵                                        [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/claim.service.ts:2:35:
+[37m      2 │ import { Injectable, inject } from [32m'@angular/core'[37m;
+        ╵                                    [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/error.interceptor.ts:1:53:
+[37m      1 │ ...HttpErrorResponse, HttpInterceptorFn } from [32m'@angular/common/http'[37m;
+        ╵                                                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "rxjs"[0m [1m[35m[plugin angular-rxjs-resolution][0m
+
+    src/app/error.interceptor.ts:2:39:
+[37m      2 │ import { catchError, throwError } from [32m'rxjs'[37m;
+        ╵                                        [32m~~~~~~[0m
+
+  You can mark the path "rxjs" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/common/http"[0m
+
+    src/app/retry.interceptor.ts:1:53:
+[37m      1 │ ...HttpErrorResponse, HttpInterceptorFn } from [32m'@angular/common/http'[37m;
+        ╵                                                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/common" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/common/http" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    src/app/retry.interceptor.ts:2:39:
+[37m      2 │ import { InjectionToken, inject } from [32m'@angular/core'[37m;
+        ╵                                        [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "rxjs"[0m [1m[35m[plugin angular-rxjs-resolution][0m
+
+    src/app/retry.interceptor.ts:3:41:
+[37m      3 │ import { retry, throwError, timer } from [32m'rxjs'[37m;
+        ╵                                          [32m~~~~~~[0m
+
+  You can mark the path "rxjs" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/platform-browser"[0m
+
+    src/main.server.ts:1:55:
+[37m      1 │ ...apContext, bootstrapApplication } from [32m'@angular/platform-browser'[37m;
+        ╵                                           [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/platform-browser" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/platform-browser" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/ssr"[0m
+
+    angular:main-server-inject-manifest:angular:main-server-inject-manifest:2:40:
+[37m      2 │ import { ɵsetAngularAppManifest } from [32m'@angular/ssr'[37m;
+        ╵                                        [32m~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/ssr" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/ssr" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/ssr"[0m
+
+    angular:main-server:angular:main-server:6:19:
+[37m      6 │             } from [32m'@angular/ssr'[37m;
+        ╵                    [32m~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/ssr" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/ssr" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/core"[0m
+
+    angular:main-server:angular:main-server:7:42:
+[37m      7 │ export { ɵresetCompiledComponents } from [32m'@angular/core'[37m;
+        ╵                                          [32m~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/core" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/core" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/ssr/node"[0m
+
+    src/server.ts:6:7:
+[37m      6 │ } from [32m'@angular/ssr/node'[37m;
+        ╵        [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/ssr" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/ssr/node" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "express"[0m
+
+    src/server.ts:7:20:
+[37m      7 │ import express from [32m'express'[37m;
+        ╵                     [32m~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "express" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "express" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/ssr"[0m
+
+    angular:ssr-entry-inject-manifest:angular:ssr-entry-inject-manifest:2:46:
+[37m      2 │ import { ɵsetAngularAppEngineManifest } from [32m'@angular/ssr'[37m;
+        ╵                                              [32m~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/ssr" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/ssr" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/ssr"[0m
+
+    angular:ssr-entry:angular:ssr-entry:6:33:
+[37m      6 │ export { AngularAppEngine } from [32m'@angular/ssr'[37m;
+        ╵                                  [32m~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/ssr" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/ssr" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@angular/platform-server/init"[0m
+
+    angular:polyfills-server:angular:polyfills-server:1:7:
+[37m      1 │ import [32m"@angular/platform-server/init"[37m;
+        ╵        [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  The Yarn Plug'n'Play manifest forbids importing "@angular/platform-server" here because it's not listed as a dependency of this package:
+
+    ../../../../.pnp.cjs:38:33:
+[37m      38 │           "packageDependencies": [32m[\[37m
+         ╵                                  [32m~~[0m
+
+  You can mark the path "@angular/platform-server/init" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+exit=1 

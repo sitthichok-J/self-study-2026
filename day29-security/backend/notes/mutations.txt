@@ -1,0 +1,24 @@
+1. bucket ไม่เติม token ตามเวลา: CAUGHT by TestLimiterRefillsWithTimeButNeverPastTheBurst
+2. bucket เติมเกิน burst: CAUGHT by TestLimiterRefillsWithTimeButNeverPastTheBurst
+3. bucket ใหม่เริ่มว่าง: CAUGHT by TestLimiterAllowsABurstThenRefuses
+4. เกณฑ์ token เปลี่ยนจาก >=1 เป็น >1: CAUGHT by TestLimiterAllowsABurstThenRefuses
+5. ไม่หัก token เมื่อผ่าน: CAUGHT by TestLimiterAllowsABurstThenRefuses
+6. เวลารอคำนวณผิด (ไม่หารด้วย rate): CAUGHT by TestLimiterTellsHowLongToWait
+7. ไม่จำกัดจำนวน bucket: CAUGHT by TestLimiterMemoryIsBounded
+8. evict ไม่ลบ bucket ที่เติมเต็มแล้ว: CAUGHT by TestLimiterEvictsIdleClientsFirst
+9. key ใช้ทั้ง host:port (เปลี่ยน port = bucket ใหม่): CAUGHT by TestRateLimitAnswers429WithRetryAfterAndJSON
+10. เชื่อ X-Forwarded-For: CAUGHT by TestForwardedForHeaderCannotPickABucket
+11. probe ถูกจำกัดด้วย: CAUGHT by TestProbesAreNeverRateLimited
+12. ไม่ส่ง Retry-After: CAUGHT by TestRateLimitAnswers429WithRetryAfterAndJSON
+13. Retry-After ปัดลง ไม่ใช่ปัดขึ้น: CAUGHT by TestRetryAfterIsAtLeastOneSecond
+14. ตอบ 503 แทน 429: CAUGHT by TestRateLimitAnswers429WithRetryAfterAndJSON
+15. ไม่นับ metric rate_limited_total: CAUGHT by TestRateLimitAnswers429WithRetryAfterAndJSON
+16. ไม่ log security_event: CAUGHT by TestRateLimitIsLoggedAsASecurityEvent
+17. log ไอพีของ client: CAUGHT by TestRateLimitIsLoggedAsASecurityEvent
+18. WithRateLimit ไม่ตั้งค่า: CAUGHT by TestLimitedRouterRefusesAfterTheBurstEvenWithoutAToken
+19. limiter อยู่หลัง auth (ไม่กัน brute force): CAUGHT by TestLimitedRouterRefusesAfterTheBurstEvenWithoutAToken
+20. 429 ไม่ได้ security headers: CAUGHT by TestRateLimitedResponseStillCarriesSecurityHeaders
+21. ค่าเริ่มต้น rps เป็น 0 (ปิด limiter): CAUGHT by TestRateLimitDefaultsAndValidation
+22. ยอมรับ rps ติดลบ: CAUGHT by TestRateLimitDefaultsAndValidation
+23. ยอมรับ burst 0 ขณะเปิด limiter: CAUGHT by TestRateLimitDefaultsAndValidation
+---- จับได้ 23 จาก 23

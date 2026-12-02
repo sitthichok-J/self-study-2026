@@ -1,0 +1,5 @@
+
+added 373 packages, and audited 374 packages in 42s
+
+found 0 vulnerabilities
+exit=0 

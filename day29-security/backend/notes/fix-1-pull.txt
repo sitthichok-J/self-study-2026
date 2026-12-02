@@ -1,0 +1,27 @@
+1.26: Pulling from library/golang
+4f4fb700ef54: Pulling fs layer
+c2acb1a7e244: Pulling fs layer
+133e21d3e00f: Pulling fs layer
+6dbc954da649: Pulling fs layer
+4d8ccf201ba4: Pulling fs layer
+b9f742273198: Pulling fs layer
+f0be6780dc18: Pulling fs layer
+4f4fb700ef54: Already exists
+4f4fb700ef54: Pull complete
+b9f742273198: Download complete
+f0be6780dc18: Download complete
+c2acb1a7e244: Download complete
+6dbc954da649: Download complete
+4d8ccf201ba4: Download complete
+133e21d3e00f: Download complete
+2ad84160eb52: Download complete
+e628acf14a3c: Download complete
+133e21d3e00f: Pull complete
+f0be6780dc18: Pull complete
+c2acb1a7e244: Pull complete
+4d8ccf201ba4: Pull complete
+b9f742273198: Pull complete
+6dbc954da649: Pull complete
+Digest: sha256:dd1390438221f8eeb6ac8d2c298a22a55a7212a09d2e66bee100f6103e036d62
+Status: Downloaded newer image for golang:1.26
+docker.io/library/golang:1.26

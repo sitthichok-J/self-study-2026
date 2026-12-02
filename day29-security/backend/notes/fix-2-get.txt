@@ -1,0 +1,19 @@
+go version go1.26.11 linux/amd64
+go: downloading github.com/klauspost/compress v1.20.2
+go: upgraded github.com/klauspost/compress v1.20.1 => v1.20.2
+go: downloading github.com/bsm/ginkgo/v2 v2.12.0
+go: downloading github.com/bsm/gomega v1.27.10
+go: downloading github.com/stretchr/testify v1.12.1
+go: downloading github.com/google/go-cmp v0.7.0
+go: downloading go.uber.org/goleak v1.3.0
+go: downloading go.yaml.in/yaml/v2 v2.4.5
+go: downloading go.opentelemetry.io/otel/sdk/metric v1.47.0
+go: downloading github.com/kylelemons/godebug v1.1.0
+go: downloading github.com/xdg-go/scram v1.1.2
+go: downloading github.com/golang/protobuf v1.5.4
+go: downloading gonum.org/v1/gonum v0.17.0
+go: downloading github.com/xdg-go/stringprep v1.0.4
+go: downloading github.com/xdg-go/pbkdf2 v1.0.0
+go: downloading go.yaml.in/yaml/v3 v3.0.5
+	github.com/klauspost/compress v1.20.2 // indirect
+exit=0 

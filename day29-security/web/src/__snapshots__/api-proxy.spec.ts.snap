@@ -1,0 +1,21 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`api proxy (SSR) > baseline: รายการ header ที่ส่งต่อ 1`] = `
+[
+  "content-type",
+  "accept",
+  "idempotency-key",
+]
+`;
+
+exports[`api proxy: เวลารอ backend (วันที่ 29) > baseline: เพดานและ allowlist ที่ใช้อยู่ 1`] = `
+{
+  "ALLOWED_METHODS": [
+    "GET",
+    "POST",
+  ],
+  "MAX_BODY_BYTES": 1048576,
+  "MAX_QUERY_LENGTH": 512,
+  "UPSTREAM_TIMEOUT_MS": 10000,
+}
+`;

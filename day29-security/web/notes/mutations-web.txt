@@ -1,0 +1,25 @@
+เทสต์ก่อนทำให้พัง: ผ่านทั้งหมด
+1. response ไม่ห้าม cache: CAUGHT by api proxy: allowlist ของ path และ method (วันที่ 29) > ทุก response (ทั้งสำเร็จและ error) ห้าม cache
+2. อนุญาต method DELETE: CAUGHT by api proxy: allowlist ของ path และ method (วันที่ 29) > method PUT → 405 และไม่เรียก backend
+3. 405 ไม่บอก Allow: CAUGHT by api proxy: allowlist ของ path และ method (วันที่ 29) > method PUT → 405 และไม่เรียก backend
+4. id ใน path รับจุดและ %: CAUGHT by api proxy: allowlist ของ path และ method (วันที่ 29) > ไม่ส่งต่อ path /claims/..%2fhealthz (404 และไม่เรียก backend)
+5. regex path ไม่ล็อกต้นสาย: CAUGHT by api proxy: allowlist ของ path และ method (วันที่ 29) > ไม่ส่งต่อ path //evil.example/claims (404 และไม่เรียก backend)
+6. POST ไป /claims/<id> ได้: CAUGHT by api proxy: allowlist ของ path และ method (วันที่ 29) > POST ไปที่ /claims/<id> ไม่ได้ (backend ไม่มี route นี้)
+7. เพดาน body เป็น 16 MB: CAUGHT by api proxy: เวลารอ backend (วันที่ 29) > baseline: เพดานและ allowlist ที่ใช้อยู่
+8. body เท่าเพดานพอดีถูกปฏิเสธ: CAUGHT by api proxy: ขนาด body (วันที่ 29) > เกิน 1 MB → 413, เท่ากับ 1 MB พอดีผ่าน
+9. ไม่บังคับ content-length: CAUGHT by api proxy: ขนาด body (วันที่ 29) > POST ที่ไม่บอก content-length (เช่น chunked) → 411 ไม่เรียก backend
+10. content-length รับตัวเลขปนตัวอักษร: CAUGHT by api proxy: ขนาด body (วันที่ 29) > content-length "-1" ใช้ไม่ได้ → 411
+11. query ยาวเท่าเพดานถูกปฏิเสธ: CAUGHT by api proxy: allowlist ของ path และ method (วันที่ 29) > query string ยาวเกินเพดาน → 414
+12. ไม่ตั้ง timeout ให้ fetch: CAUGHT by api proxy: เวลารอ backend (วันที่ 29) > ส่ง AbortSignal ที่หมดเวลาไปกับทุก request
+13. timeout ถูกตอบเป็น 502: CAUGHT by api proxy: เวลารอ backend (วันที่ 29) > เพดานเวลาที่ตั้งไว้ใช้จริง: fetch ที่ค้างถูกตัดเมื่อครบเวลา
+14. ส่ง authorization ต่อ: CAUGHT by api proxy (SSR) > ส่งต่อเฉพาะ header ที่อนุญาต (content-type, accept, idempotency-key) ไม่ส่ง cookie/authorization/content-length
+15. CSP ไม่มี frame-ancestors: CAUGHT by security headers (SSR server) > CSP > ปิดทุกอย่างเป็นค่าเริ่มต้น และห้ามฝัง/ถูกฝัง
+16. CSP object-src เปิด self: CAUGHT by security headers (SSR server) > CSP > ปิดทุกอย่างเป็นค่าเริ่มต้น และห้ามฝัง/ถูกฝัง
+17. CSP default-src เป็น *: CAUGHT by security headers (SSR server) > CSP > ปิดทุกอย่างเป็นค่าเริ่มต้น และห้ามฝัง/ถูกฝัง
+18. CSP เปิด unsafe-eval: CAUGHT by security headers (SSR server) > CSP > ไม่มี wildcard, http:, https: หรือ eval ในที่ไหนเลย
+19. CSP เปิด connect-src ทุก https: CAUGHT by security headers (SSR server) > CSP > ไม่มี wildcard, http:, https: หรือ eval ในที่ไหนเลย
+20. ไม่เรียก next(): CAUGHT by security headers (SSR server) > ตั้งครบทุก header แล้วเรียก next() ครั้งเดียว
+21. ไม่ตั้ง nosniff: CAUGHT by security headers (SSR server) > X-Content-Type-Options = nosniff
+22. ตั้งแค่ header แรก: CAUGHT by security headers (SSR server) > ตั้งครบทุก header แล้วเรียก next() ครั้งเดียว
+
+จับได้ 22 จาก 22

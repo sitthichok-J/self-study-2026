@@ -1,0 +1,375 @@
+?   	github.com/sitthichok-J/self-study-2026/day29-security/backend/cmd/api	[no test files]
+?   	github.com/sitthichok-J/self-study-2026/day29-security/backend/cmd/mint	[no test files]
+?   	github.com/sitthichok-J/self-study-2026/day29-security/backend/cmd/worker	[no test files]
+=== RUN   TestPostCreatesThenReplays
+--- PASS: TestPostCreatesThenReplays (0.00s)
+=== RUN   TestPostErrors
+=== RUN   TestPostErrors/missing_key
+=== RUN   TestPostErrors/bad_json
+=== RUN   TestPostErrors/unknown_field
+=== RUN   TestPostErrors/real_id
+=== RUN   TestPostErrors/zero_amount
+=== RUN   TestPostErrors/float_amount
+=== RUN   TestPostErrors/empty_body
+--- PASS: TestPostErrors (0.00s)
+    --- PASS: TestPostErrors/missing_key (0.00s)
+    --- PASS: TestPostErrors/bad_json (0.00s)
+    --- PASS: TestPostErrors/unknown_field (0.00s)
+    --- PASS: TestPostErrors/real_id (0.00s)
+    --- PASS: TestPostErrors/zero_amount (0.00s)
+    --- PASS: TestPostErrors/float_amount (0.00s)
+    --- PASS: TestPostErrors/empty_body (0.00s)
+=== RUN   TestPostConflict
+--- PASS: TestPostConflict (0.00s)
+=== RUN   TestPostBodyTooLarge
+--- PASS: TestPostBodyTooLarge (0.01s)
+=== RUN   TestGet
+--- PASS: TestGet (0.00s)
+=== RUN   TestListQueryValidation
+--- PASS: TestListQueryValidation (0.00s)
+=== RUN   TestListShape
+--- PASS: TestListShape (0.00s)
+=== RUN   TestHealthAndReady
+--- PASS: TestHealthAndReady (0.00s)
+=== RUN   TestInternalErrorDoesNotLeakDetails
+--- PASS: TestInternalErrorDoesNotLeakDetails (0.00s)
+=== RUN   TestMethodNotAllowed
+--- PASS: TestMethodNotAllowed (0.00s)
+=== RUN   TestLimiterAllowsABurstThenRefuses
+--- PASS: TestLimiterAllowsABurstThenRefuses (0.00s)
+=== RUN   TestLimiterRefillsWithTimeButNeverPastTheBurst
+--- PASS: TestLimiterRefillsWithTimeButNeverPastTheBurst (0.00s)
+=== RUN   TestLimiterTellsHowLongToWait
+--- PASS: TestLimiterTellsHowLongToWait (0.00s)
+=== RUN   TestLimiterKeepsClientsApart
+--- PASS: TestLimiterKeepsClientsApart (0.00s)
+=== RUN   TestLimiterMemoryIsBounded
+--- PASS: TestLimiterMemoryIsBounded (0.13s)
+=== RUN   TestLimiterEvictsIdleClientsFirst
+--- PASS: TestLimiterEvictsIdleClientsFirst (0.00s)
+=== RUN   TestRateLimitAnswers429WithRetryAfterAndJSON
+--- PASS: TestRateLimitAnswers429WithRetryAfterAndJSON (0.00s)
+=== RUN   TestRetryAfterIsAtLeastOneSecond
+--- PASS: TestRetryAfterIsAtLeastOneSecond (0.00s)
+=== RUN   TestProbesAreNeverRateLimited
+--- PASS: TestProbesAreNeverRateLimited (0.00s)
+=== RUN   TestForwardedForHeaderCannotPickABucket
+--- PASS: TestForwardedForHeaderCannotPickABucket (0.00s)
+=== RUN   TestRateLimitIsLoggedAsASecurityEvent
+--- PASS: TestRateLimitIsLoggedAsASecurityEvent (0.00s)
+=== RUN   TestNewWithoutTheOptionNeverLimits
+--- PASS: TestNewWithoutTheOptionNeverLimits (0.01s)
+=== RUN   TestZeroRateLeavesTheLimiterOff
+--- PASS: TestZeroRateLeavesTheLimiterOff (0.00s)
+=== RUN   TestLimitedRouterRefusesAfterTheBurstEvenWithoutAToken
+--- PASS: TestLimitedRouterRefusesAfterTheBurstEvenWithoutAToken (0.00s)
+=== RUN   TestRateLimitedResponseStillCarriesSecurityHeaders
+--- PASS: TestRateLimitedResponseStillCarriesSecurityHeaders (0.00s)
+=== RUN   TestLimitedRouterKeepsProbesOpen
+--- PASS: TestLimitedRouterKeepsProbesOpen (0.00s)
+=== RUN   TestClaimsRoutesRequireAuth
+--- PASS: TestClaimsRoutesRequireAuth (0.00s)
+=== RUN   TestBadTokensAre401WithOneGenericBody
+--- PASS: TestBadTokensAre401WithOneGenericBody (0.00s)
+=== RUN   TestAuthFailureIsLoggedWithoutTheToken
+--- PASS: TestAuthFailureIsLoggedWithoutTheToken (0.00s)
+=== RUN   TestHealthEndpointsStayOpen
+--- PASS: TestHealthEndpointsStayOpen (0.00s)
+=== RUN   TestMetricsNotServedOnPublicPort
+--- PASS: TestMetricsNotServedOnPublicPort (0.00s)
+=== RUN   TestNewRefusesNilVerifier
+--- PASS: TestNewRefusesNilVerifier (0.00s)
+=== RUN   TestIDORReadingAnotherUsersClaimLooksLikeNotFound
+--- PASS: TestIDORReadingAnotherUsersClaimLooksLikeNotFound (0.00s)
+=== RUN   TestIDORStillBlockedWhenTheClaimIsCached
+--- PASS: TestIDORStillBlockedWhenTheClaimIsCached (0.00s)
+=== RUN   TestIDORAccessIsLoggedAsSecurityEvent
+--- PASS: TestIDORAccessIsLoggedAsSecurityEvent (0.00s)
+=== RUN   TestListShowsOnlyOwnClaimsAndStaffSeesAll
+--- PASS: TestListShowsOnlyOwnClaimsAndStaffSeesAll (0.00s)
+=== RUN   TestListCacheIsNotSharedBetweenUsers
+--- PASS: TestListCacheIsNotSharedBetweenUsers (0.00s)
+=== RUN   TestStaffCanReadAnyClaim
+--- PASS: TestStaffCanReadAnyClaim (0.00s)
+=== RUN   TestOwnerComesFromTheTokenNotTheBody
+--- PASS: TestOwnerComesFromTheTokenNotTheBody (0.00s)
+=== RUN   TestIdempotencyKeysAreScopedPerUser
+--- PASS: TestIdempotencyKeysAreScopedPerUser (0.00s)
+=== RUN   TestSecurityHeadersOnEveryResponse
+--- PASS: TestSecurityHeadersOnEveryResponse (0.00s)
+=== RUN   TestRequestAndTraceHeadersAreHandled
+--- PASS: TestRequestAndTraceHeadersAreHandled (0.00s)
+=== RUN   TestHTTPMetricsUseRouteTemplates
+--- PASS: TestHTTPMetricsUseRouteTemplates (0.00s)
+PASS
+ok  	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/adapter/http	0.194s
+?   	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/adapter/kafka	[no test files]
+?   	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/adapter/postgres	[no test files]
+?   	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/adapter/redis	[no test files]
+=== RUN   TestMintVerifyRoundTrip
+--- PASS: TestMintVerifyRoundTrip (0.00s)
+=== RUN   TestRejects
+=== RUN   TestRejects/empty
+=== RUN   TestRejects/two_parts
+=== RUN   TestRejects/four_parts
+=== RUN   TestRejects/not_base64
+=== RUN   TestRejects/too_long
+=== RUN   TestRejects/alg_none
+=== RUN   TestRejects/alg_none_with_sig
+=== RUN   TestRejects/alg_lowercase
+=== RUN   TestRejects/alg_RS256
+=== RUN   TestRejects/alg_HS512
+=== RUN   TestRejects/no_alg
+=== RUN   TestRejects/tampered_payload
+=== RUN   TestRejects/empty_signature
+=== RUN   TestRejects/wrong_key
+=== RUN   TestRejects/expired
+=== RUN   TestRejects/no_exp
+=== RUN   TestRejects/lifetime_1_day
+=== RUN   TestRejects/nbf_in_future
+=== RUN   TestRejects/wrong_issuer
+=== RUN   TestRejects/no_issuer
+=== RUN   TestRejects/wrong_audience
+=== RUN   TestRejects/audience_list_without_ours
+=== RUN   TestRejects/no_sub
+=== RUN   TestRejects/sub_with_spaces
+=== RUN   TestRejects/sub_too_long
+=== RUN   TestRejects/unknown_role
+=== RUN   TestRejects/payload_not_json
+--- PASS: TestRejects (0.00s)
+    --- PASS: TestRejects/empty (0.00s)
+    --- PASS: TestRejects/two_parts (0.00s)
+    --- PASS: TestRejects/four_parts (0.00s)
+    --- PASS: TestRejects/not_base64 (0.00s)
+    --- PASS: TestRejects/too_long (0.00s)
+    --- PASS: TestRejects/alg_none (0.00s)
+    --- PASS: TestRejects/alg_none_with_sig (0.00s)
+    --- PASS: TestRejects/alg_lowercase (0.00s)
+    --- PASS: TestRejects/alg_RS256 (0.00s)
+    --- PASS: TestRejects/alg_HS512 (0.00s)
+    --- PASS: TestRejects/no_alg (0.00s)
+    --- PASS: TestRejects/tampered_payload (0.00s)
+    --- PASS: TestRejects/empty_signature (0.00s)
+    --- PASS: TestRejects/wrong_key (0.00s)
+    --- PASS: TestRejects/expired (0.00s)
+    --- PASS: TestRejects/no_exp (0.00s)
+    --- PASS: TestRejects/lifetime_1_day (0.00s)
+    --- PASS: TestRejects/nbf_in_future (0.00s)
+    --- PASS: TestRejects/wrong_issuer (0.00s)
+    --- PASS: TestRejects/no_issuer (0.00s)
+    --- PASS: TestRejects/wrong_audience (0.00s)
+    --- PASS: TestRejects/audience_list_without_ours (0.00s)
+    --- PASS: TestRejects/no_sub (0.00s)
+    --- PASS: TestRejects/sub_with_spaces (0.00s)
+    --- PASS: TestRejects/sub_too_long (0.00s)
+    --- PASS: TestRejects/unknown_role (0.00s)
+    --- PASS: TestRejects/payload_not_json (0.00s)
+=== RUN   TestAudienceListContainingOursIsAccepted
+--- PASS: TestAudienceListContainingOursIsAccepted (0.00s)
+=== RUN   TestLeewayAndExpiryBoundary
+--- PASS: TestLeewayAndExpiryBoundary (0.00s)
+=== RUN   TestNewVerifierRejectsWeakConfig
+--- PASS: TestNewVerifierRejectsWeakConfig (0.00s)
+=== RUN   TestBearerToken
+--- PASS: TestBearerToken (0.00s)
+=== RUN   TestReasonsListMatchesWhatReasonReturns
+--- PASS: TestReasonsListMatchesWhatReasonReturns (0.00s)
+=== RUN   TestReasonLabelsAreBounded
+--- PASS: TestReasonLabelsAreBounded (0.00s)
+PASS
+ok  	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/auth	0.009s
+=== RUN   TestBaseline
+--- PASS: TestBaseline (0.01s)
+PASS
+ok  	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/baseline	0.019s
+=== RUN   TestLoad
+--- PASS: TestLoad (0.00s)
+=== RUN   TestSecurityDefaultsAndVerifier
+--- PASS: TestSecurityDefaultsAndVerifier (0.00s)
+=== RUN   TestWorkerLoadsWithoutJWTSecret
+--- PASS: TestWorkerLoadsWithoutJWTSecret (0.00s)
+=== RUN   TestRateLimitDefaultsAndValidation
+--- PASS: TestRateLimitDefaultsAndValidation (0.00s)
+PASS
+ok  	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/config	0.008s
+=== RUN   TestNewClaimValidation
+=== RUN   TestNewClaimValidation/ok
+=== RUN   TestNewClaimValidation/no_key
+=== RUN   TestNewClaimValidation/key_too_long
+=== RUN   TestNewClaimValidation/real-looking_ref
+=== RUN   TestNewClaimValidation/lowercase_ref
+=== RUN   TestNewClaimValidation/short_ref
+=== RUN   TestNewClaimValidation/zero_amount
+=== RUN   TestNewClaimValidation/negative_amount
+=== RUN   TestNewClaimValidation/too_big
+=== RUN   TestNewClaimValidation/max_ok
+--- PASS: TestNewClaimValidation (0.00s)
+    --- PASS: TestNewClaimValidation/ok (0.00s)
+    --- PASS: TestNewClaimValidation/no_key (0.00s)
+    --- PASS: TestNewClaimValidation/key_too_long (0.00s)
+    --- PASS: TestNewClaimValidation/real-looking_ref (0.00s)
+    --- PASS: TestNewClaimValidation/lowercase_ref (0.00s)
+    --- PASS: TestNewClaimValidation/short_ref (0.00s)
+    --- PASS: TestNewClaimValidation/zero_amount (0.00s)
+    --- PASS: TestNewClaimValidation/negative_amount (0.00s)
+    --- PASS: TestNewClaimValidation/too_big (0.00s)
+    --- PASS: TestNewClaimValidation/max_ok (0.00s)
+=== RUN   TestTransitions
+--- PASS: TestTransitions (0.00s)
+=== RUN   TestEvaluate
+--- PASS: TestEvaluate (0.00s)
+=== RUN   TestRequestHashStable
+--- PASS: TestRequestHashStable (0.00s)
+=== RUN   TestUUID
+--- PASS: TestUUID (0.00s)
+=== RUN   TestParseStatus
+--- PASS: TestParseStatus (0.00s)
+PASS
+ok  	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/domain	0.008s
+?   	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/memory	[no test files]
+=== RUN   TestCounterTextFormatFromRealRegistry
+--- PASS: TestCounterTextFormatFromRealRegistry (0.00s)
+=== RUN   TestMetricsEndpointContentType
+--- PASS: TestMetricsEndpointContentType (0.00s)
+=== RUN   TestCounterNeverDecreasesAndLabelMisuseFailsLoudly
+--- PASS: TestCounterNeverDecreasesAndLabelMisuseFailsLoudly (0.00s)
+=== RUN   TestHistogramRecordsCountAndBuckets
+--- PASS: TestHistogramRecordsCountAndBuckets (0.00s)
+=== RUN   TestKnownSeriesStartAtZero
+--- PASS: TestKnownSeriesStartAtZero (0.00s)
+=== RUN   TestRuntimeMetricsComeFromTheStandardCollectors
+--- PASS: TestRuntimeMetricsComeFromTheStandardCollectors (0.00s)
+=== RUN   TestGaugeFuncIsReadAtScrapeTime
+--- PASS: TestGaugeFuncIsReadAtScrapeTime (0.00s)
+=== RUN   TestTraceparentParse
+--- PASS: TestTraceparentParse (0.00s)
+=== RUN   TestSpanParentingAndKind
+--- PASS: TestSpanParentingAndKind (0.00s)
+=== RUN   TestSpanAttributesAndError
+--- PASS: TestSpanAttributesAndError (0.00s)
+=== RUN   TestRemoteParentContinuesTheTrace
+--- PASS: TestRemoteParentContinuesTheTrace (0.00s)
+=== RUN   TestUnsampledRemoteParentIsNotExported
+--- PASS: TestUnsampledRemoteParentIsNotExported (0.00s)
+=== RUN   TestNoContextMeansNoIDs
+--- PASS: TestNoContextMeansNoIDs (0.00s)
+=== RUN   TestExportCallsAreCountedByResult
+--- PASS: TestExportCallsAreCountedByResult (0.00s)
+=== RUN   TestRequestIDShape
+--- PASS: TestRequestIDShape (0.00s)
+=== RUN   TestLoggerAddsTraceAndRequestID
+--- PASS: TestLoggerAddsTraceAndRequestID (0.00s)
+=== RUN   TestLoggerRedactsSensitiveKeys
+--- PASS: TestLoggerRedactsSensitiveKeys (0.00s)
+=== RUN   TestHTTPMiddlewareRecordsRouteNotRawPath
+--- PASS: TestHTTPMiddlewareRecordsRouteNotRawPath (0.00s)
+=== RUN   TestHTTPMiddlewareRequestIDHandling
+--- PASS: TestHTTPMiddlewareRequestIDHandling (0.00s)
+=== RUN   TestHTTPMiddlewareContinuesIncomingTrace
+--- PASS: TestHTTPMiddlewareContinuesIncomingTrace (0.00s)
+=== RUN   TestHTTPMiddlewarePanicBecomes500WithoutLeak
+--- PASS: TestHTTPMiddlewarePanicBecomes500WithoutLeak (0.00s)
+=== RUN   TestHTTPMiddlewareServerErrorMarksSpan
+--- PASS: TestHTTPMiddlewareServerErrorMarksSpan (0.00s)
+=== RUN   TestMetricFamilyNamesAreTheContractWithDeployFiles
+--- PASS: TestMetricFamilyNamesAreTheContractWithDeployFiles (0.00s)
+=== RUN   TestMetricsMuxServesMetricsAndHealth
+--- PASS: TestMetricsMuxServesMetricsAndHealth (0.00s)
+=== RUN   TestSetupTracingWithoutEndpointStillGivesIDs
+--- PASS: TestSetupTracingWithoutEndpointStillGivesIDs (0.00s)
+=== RUN   TestSetupTracingWithEndpointDoesNotHangOnShutdown
+2026/12/02 04:54:42 traces export: Post "http://127.0.0.1:1/v1/traces": dial tcp 127.0.0.1:1: connect: connection refused
+--- PASS: TestSetupTracingWithEndpointDoesNotHangOnShutdown (0.00s)
+=== RUN   TestSetupTracingRejectsBadEndpointWithoutStoppingTheService
+2026/12/02 04:54:42 ERROR trace exporter disabled err="parse \"://not a url\": missing protocol scheme"
+--- PASS: TestSetupTracingRejectsBadEndpointWithoutStoppingTheService (0.00s)
+=== RUN   TestNormalizeEndpoint
+--- PASS: TestNormalizeEndpoint (0.00s)
+=== RUN   TestSetupTracingPostsSpansToV1Traces
+--- PASS: TestSetupTracingPostsSpansToV1Traces (0.01s)
+PASS
+ok  	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/obs	0.044s
+?   	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/port	[no test files]
+=== RUN   TestGetEnforcesOwnerAndStaff
+--- PASS: TestGetEnforcesOwnerAndStaff (0.00s)
+=== RUN   TestListWithoutIdentityFailsClosed
+--- PASS: TestListWithoutIdentityFailsClosed (0.00s)
+=== RUN   TestSubmitNeedsAnOwner
+--- PASS: TestSubmitNeedsAnOwner (0.00s)
+=== RUN   TestIdempotencyIsPerOwnerInRepo
+--- PASS: TestIdempotencyIsPerOwnerInRepo (0.00s)
+=== RUN   TestMemoryListOwnerFilter
+--- PASS: TestMemoryListOwnerFilter (0.00s)
+=== RUN   TestBusinessMetrics
+--- PASS: TestBusinessMetrics (0.00s)
+=== RUN   TestConsumerRetryAndDLQCounters
+--- PASS: TestConsumerRetryAndDLQCounters (0.00s)
+=== RUN   TestTraceContinuesFromRequestThroughOutboxToWorker
+--- PASS: TestTraceContinuesFromRequestThroughOutboxToWorker (0.00s)
+=== RUN   TestOutboxPublishSpanJoinsRequestTrace
+--- PASS: TestOutboxPublishSpanJoinsRequestTrace (0.00s)
+=== RUN   TestConsumerIgnoresForgedTraceparent
+--- PASS: TestConsumerIgnoresForgedTraceparent (0.00s)
+=== RUN   TestSlowRepoShowsUpAsTheLongestSpan
+--- PASS: TestSlowRepoShowsUpAsTheLongestSpan (0.06s)
+=== RUN   TestRepoErrorMarksSpan
+--- PASS: TestRepoErrorMarksSpan (0.00s)
+=== RUN   TestEventPayloadStaysSmallAndHasNoPersonalData
+--- PASS: TestEventPayloadStaysSmallAndHasNoPersonalData (0.00s)
+=== RUN   TestSubmitCreatesPendingAndOutbox
+--- PASS: TestSubmitCreatesPendingAndOutbox (0.00s)
+=== RUN   TestSubmitInvalidWritesNothing
+--- PASS: TestSubmitInvalidWritesNothing (0.00s)
+=== RUN   TestIdempotencySameKeySamePayload
+--- PASS: TestIdempotencySameKeySamePayload (0.00s)
+=== RUN   TestIdempotencySameKeyDifferentPayload
+--- PASS: TestIdempotencySameKeyDifferentPayload (0.00s)
+=== RUN   TestIdempotencyConcurrent
+--- PASS: TestIdempotencyConcurrent (0.00s)
+=== RUN   TestRelayPublishesAndMarksSent
+--- PASS: TestRelayPublishesAndMarksSent (0.00s)
+=== RUN   TestRelayBrokerDownKeepsEventAndRetries
+--- PASS: TestRelayBrokerDownKeepsEventAndRetries (0.00s)
+=== RUN   TestRelayStopsAtFirstFailurePreservingOrder
+--- PASS: TestRelayStopsAtFirstFailurePreservingOrder (0.00s)
+=== RUN   TestProcessApprovesAndRejects
+--- PASS: TestProcessApprovesAndRejects (0.00s)
+=== RUN   TestProcessIsIdempotentOnRedelivery
+--- PASS: TestProcessIsIdempotentOnRedelivery (0.00s)
+=== RUN   TestProcessDoesNotOverwriteFinalState
+--- PASS: TestProcessDoesNotOverwriteFinalState (0.00s)
+=== RUN   TestProcessUnknownClaim
+--- PASS: TestProcessUnknownClaim (0.00s)
+=== RUN   TestConsumerHappyPath
+--- PASS: TestConsumerHappyPath (0.00s)
+=== RUN   TestConsumerRetriesTransientThenSucceeds
+--- PASS: TestConsumerRetriesTransientThenSucceeds (0.00s)
+=== RUN   TestConsumerSendsPoisonToDLQAfterMaxAttempts
+--- PASS: TestConsumerSendsPoisonToDLQAfterMaxAttempts (0.00s)
+=== RUN   TestConsumerAttemptCountIsBounded
+--- PASS: TestConsumerAttemptCountIsBounded (0.00s)
+=== RUN   TestConsumerBadPayloadGoesStraightToDLQ
+--- PASS: TestConsumerBadPayloadGoesStraightToDLQ (0.00s)
+=== RUN   TestConsumerUnknownClaimIsPermanent
+--- PASS: TestConsumerUnknownClaimIsPermanent (0.00s)
+=== RUN   TestConsumerDLQPublishFailureDoesNotCommit
+--- PASS: TestConsumerDLQPublishFailureDoesNotCommit (0.00s)
+=== RUN   TestConsumerStopsRetryingWhenShuttingDown
+--- PASS: TestConsumerStopsRetryingWhenShuttingDown (0.00s)
+=== RUN   TestGetUsesCacheAndInvalidatesOnProcess
+--- PASS: TestGetUsesCacheAndInvalidatesOnProcess (0.00s)
+=== RUN   TestCacheFailureFallsBackToDB
+--- PASS: TestCacheFailureFallsBackToDB (0.00s)
+=== RUN   TestNilCacheIsAllowed
+--- PASS: TestNilCacheIsAllowed (0.00s)
+=== RUN   TestGetValidation
+--- PASS: TestGetValidation (0.00s)
+=== RUN   TestListFilterAndPagination
+--- PASS: TestListFilterAndPagination (0.00s)
+=== RUN   TestListEmptyIsNotNil
+--- PASS: TestListEmptyIsNotNil (0.00s)
+=== RUN   TestListBounds
+--- PASS: TestListBounds (0.00s)
+PASS
+ok  	github.com/sitthichok-J/self-study-2026/day29-security/backend/internal/service	0.078s
+exit=0 

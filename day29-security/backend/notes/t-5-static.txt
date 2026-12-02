@@ -1,0 +1,51 @@
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+test_app_containers_are_locked_down (test_infra.TestComposeHardening.test_app_containers_are_locked_down) ... ok
+test_dockerfile_runs_nonroot (test_infra.TestComposeHardening.test_dockerfile_runs_nonroot) ... ok
+test_every_published_port_is_loopback_only (test_infra.TestComposeHardening.test_every_published_port_is_loopback_only) ... ok
+test_grafana_has_no_anonymous_access (test_infra.TestComposeHardening.test_grafana_has_no_anonymous_access) ... ok
+test_images_are_pinned (test_infra.TestComposeHardening.test_images_are_pinned) ... ok
+test_jaeger_accepts_otlp_and_apps_point_at_it (test_infra.TestComposeHardening.test_jaeger_accepts_otlp_and_apps_point_at_it) ... ok
+test_metrics_port_is_not_published (test_infra.TestComposeHardening.test_metrics_port_is_not_published) ... ok
+test_nothing_is_privileged_or_host_networked (test_infra.TestComposeHardening.test_nothing_is_privileged_or_host_networked) ... ok
+test_otlp_port_is_not_published (test_infra.TestComposeHardening.test_otlp_port_is_not_published) ... ok
+test_secrets_are_required_from_the_environment (test_infra.TestComposeHardening.test_secrets_are_required_from_the_environment) ... ok
+test_worker_gets_no_jwt_secret (test_infra.TestComposeHardening.test_worker_gets_no_jwt_secret) ... ok
+test_dashboard_is_valid_and_stable (test_infra.TestDashboard.test_dashboard_is_valid_and_stable) ... ok
+test_dashboard_provider_path_matches_the_mount (test_infra.TestDashboard.test_dashboard_provider_path_matches_the_mount) ... ok
+test_datasource_uids_match_provisioning (test_infra.TestDashboard.test_datasource_uids_match_provisioning) ... ok
+test_every_panel_queries_a_known_metric_with_known_labels (test_infra.TestDashboard.test_every_panel_queries_a_known_metric_with_known_labels) ... ok
+test_panels_do_not_overlap_and_fit_the_grid (test_infra.TestDashboard.test_panels_do_not_overlap_and_fit_the_grid) ... ok
+test_red_and_use_sections_exist (test_infra.TestDashboard.test_red_and_use_sections_exist) ... ok
+test_readme_names_the_stdlib_deviation (test_infra.TestDocsExist.test_readme_names_the_stdlib_deviation) ... ok
+test_security_md_has_no_stale_rate_limit_claim (test_infra.TestDocsExist.test_security_md_has_no_stale_rate_limit_claim) ... ok
+test_security_md_lists_open_items (test_infra.TestDocsExist.test_security_md_lists_open_items) ... ok
+test_counters_end_in_total_and_histograms_in_seconds (test_infra.TestMetricContract.test_counters_end_in_total_and_histograms_in_seconds) ... ok
+test_no_high_cardinality_label_names (test_infra.TestMetricContract.test_no_high_cardinality_label_names) ... ok
+test_parser_finds_the_expected_families (test_infra.TestMetricContract.test_parser_finds_the_expected_families) ... ok
+test_every_up_has_a_down (test_infra.TestMigrations.test_every_up_has_a_down) ... ok
+test_owner_migration_scopes_idempotency_per_owner (test_infra.TestMigrations.test_owner_migration_scopes_idempotency_per_owner) ... ok
+test_repo_sql_matches_the_scoped_constraint (test_infra.TestMigrations.test_repo_sql_matches_the_scoped_constraint) ... ok
+test_env_file_is_git_ignored (test_infra.TestNoSecretsInRepo.test_env_file_is_git_ignored) ... ok
+test_no_hardcoded_secret_assignments_outside_tests (test_infra.TestNoSecretsInRepo.test_no_hardcoded_secret_assignments_outside_tests) ... ok
+test_no_private_keys_cloud_keys_or_real_looking_tokens (test_infra.TestNoSecretsInRepo.test_no_private_keys_cloud_keys_or_real_looking_tokens) ... ok
+test_go_sum_matches_go_mod_for_compress (test_infra.TestPatchedDependencies.test_go_sum_matches_go_mod_for_compress) ... ok
+test_klauspost_compress_has_the_fix_for_go_2026_6865 (test_infra.TestPatchedDependencies.test_klauspost_compress_has_the_fix_for_go_2026_6865) ... ok
+test_alert_metrics_and_labels_exist_in_go (test_infra.TestPrometheus.test_alert_metrics_and_labels_exist_in_go) ... ok
+test_alert_rules_are_well_formed (test_infra.TestPrometheus.test_alert_rules_are_well_formed) ... ok
+test_rules_file_is_mounted_where_prometheus_expects_it (test_infra.TestPrometheus.test_rules_file_is_mounted_where_prometheus_expects_it) ... ok
+test_scrape_targets_are_the_internal_metrics_ports (test_infra.TestPrometheus.test_scrape_targets_are_the_internal_metrics_ports) ... ok
+test_the_required_alerts_exist (test_infra.TestPrometheus.test_the_required_alerts_exist) ... ok
+test_compose_passes_rate_limit_settings_to_api (test_infra.TestRateLimitWiring.test_compose_passes_rate_limit_settings_to_api) ... ok
+test_config_reads_both_variables_with_safe_defaults (test_infra.TestRateLimitWiring.test_config_reads_both_variables_with_safe_defaults) ... ok
+test_limiter_does_not_trust_forwarded_for (test_infra.TestRateLimitWiring.test_limiter_does_not_trust_forwarded_for) ... ok
+test_main_enables_limiter_and_header_cap (test_infra.TestRateLimitWiring.test_main_enables_limiter_and_header_cap) ... ok
+test_rate_limited_metric_is_part_of_the_contract (test_infra.TestRateLimitWiring.test_rate_limited_metric_is_part_of_the_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 1.150s
+
+OK
+exit=0 

@@ -1,0 +1,11 @@
+
+ RUN  v5.1.2 /sessions/rcw-01cb41swz6wgjyln9epg3ara/scratch/webt
+
+ ✓ src/api-proxy.spec.ts (50 tests) 67ms
+ ✓ src/security-headers.spec.ts (13 tests) 10ms
+
+ Test Files  2 passed (2)
+      Tests  63 passed (63)
+   Start at  04:38:00
+   Duration  332ms (tests 65%, import 16%, worker 10%, transform 8%)
+
