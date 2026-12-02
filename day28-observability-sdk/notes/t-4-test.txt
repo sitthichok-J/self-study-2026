@@ -1,0 +1,16 @@
+?   	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/cmd/api	[no test files]
+?   	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/cmd/mint	[no test files]
+?   	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/cmd/worker	[no test files]
+ok  	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/adapter/http	0.033s
+?   	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/adapter/kafka	[no test files]
+?   	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/adapter/postgres	[no test files]
+?   	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/adapter/redis	[no test files]
+ok  	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/auth	0.007s
+ok  	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/baseline	0.019s
+ok  	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/config	0.009s
+ok  	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/domain	0.006s
+?   	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/memory	[no test files]
+ok  	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/obs	0.033s
+?   	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/port	[no test files]
+ok  	github.com/sitthichok-J/self-study-2026/day28-observability-sdk/internal/service	0.076s
+exit=0 

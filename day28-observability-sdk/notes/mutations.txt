@@ -1,0 +1,23 @@
+1. span kind ถูกแทนด้วย internal ทุกครั้ง: CAUGHT by TestSpanParentingAndKind
+2. parent span id หาย: CAUGHT by TestSpanParentingAndKind
+3. SetError ไม่ตั้ง status: CAUGHT by TestSpanAttributesAndError
+4. MarkError ไม่ทำอะไร: CAUGHT by TestHTTPMiddlewarePanicBecomes500WithoutLeak
+5. ContextWithRemote ตั้ง sampled เสมอ: CAUGHT by TestUnsampledRemoteParentIsNotExported
+6. TraceparentFromContext คืนค่าว่าง: CAUGHT by TestRemoteParentContinuesTheTrace
+7. ParseTraceparent รับ header เสีย: CAUGHT by TestTraceparentParse
+8. service.name ผิด: CAUGHT by TestSpanParentingAndKind
+9. request id สั้นลงครึ่งหนึ่ง: CAUGHT by TestRequestIDShape
+10. log ไม่มี trace_id: CAUGHT by TestLoggerAddsTraceAndRequestID
+11. log ไม่ซ่อนคีย์ที่มี token: CAUGHT by TestLoggerRedactsSensitiveKeys
+12. route label เป็น path จริง: CAUGHT by TestHTTPMiddlewareRecordsRouteNotRawPath
+13. in-flight ไม่ลดลง: CAUGHT by TestHTTPMiddlewareRecordsRouteNotRawPath
+14. ชื่อ metric http_requests_total เปลี่ยน: CAUGHT by TestMetricFamilyNamesAreTheContractWithDeployFiles
+15. ไม่สร้าง series dlq ที่ 0: CAUGHT by TestKnownSeriesStartAtZero
+16. ไม่ลง collector ของ Go runtime: CAUGHT by TestRuntimeMetricsComeFromTheStandardCollectors
+17. Inc นับเพิ่มทีละ 2: CAUGHT by TestCounterTextFormatFromRealRegistry
+18. นับผลส่ง trace สลับ ok/error: CAUGHT by TestExportCallsAreCountedByResult
+19. ส่ง error ของ exporter ไม่ต่อให้ SDK: CAUGHT by TestExportCallsAreCountedByResult
+20. /metrics รับ path อื่นด้วย: CAUGHT by TestMetricsMuxServesMetricsAndHealth
+21. endpoint ไม่มี path ไม่ถูกเติม /v1/traces (บั๊กที่รันจริงเจอ): CAUGHT by TestNormalizeEndpoint
+22. endpoint ไม่มี scheme ถูกรับ: CAUGHT by TestNormalizeEndpoint
+---- จับได้ 22 จาก 22
